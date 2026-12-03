@@ -78,3 +78,14 @@
     @apply flex justify-center items-center rounded border border-gray-100 py-3 hover:bg-gray-600 
     
 }
+
+.card::before{
+    content: '';
+    height: 120px;
+    z-index: -1;
+    width: 100%;
+    @apply bg-black/5;
+    position: absolute;
+    top: 0;
+    left: 0;
+}
