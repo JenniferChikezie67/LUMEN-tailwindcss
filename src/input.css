@@ -84,8 +84,13 @@
     height: 120px;
     z-index: -1;
     width: 100%;
-    @apply bg-black/5;
+    @apply bg-emerald-600;
     position: absolute;
     top: 0;
     left: 0;
+}
+
+/* Toggle Button Styles for Lesson 7 */
+#lesson7toggle button.active{
+    @apply bg-emerald-700 text-white;
 }
